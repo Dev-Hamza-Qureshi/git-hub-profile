@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Space Mono', monospace;
+}
+
+html,body{
+    height:100%;
+    background:#D2DCB6;
+}
+
+.container{
+    max-width:800px;
+    margin:48px auto;
+    background: #A1BC98;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:8px 12px;
+    border:1px solid #61666d;
+    border-radius:6px;
+}
+
+.search-box .search-input{
+    flex:1;
+    border:0;
+    outline:0;
+    font-size:16px;
+    background:transparent;
+}
+
+.info-box{
+    margin-top:18px;
+}
+
+.help{
+    color:#e8efea;
+    padding:20px;
+    text-align:center;
+}
+
+.user-details{display:flex;flex-direction:column;gap:12px}
+.img-box img{width:96px;height:96px;border-radius:50%;display:block}
+.details .name{font-size:18px}
+.user-profile{display:flex;gap:12px}
+.user-profile > div{background:#778873;padding:8px;border-radius:6px;text-align:center;min-width:80px}
+.user-other-details{display:flex;flex-wrap:wrap;gap:12px;color:#fff;font-weight: bold;}
+
+.error{color:#b91c1c;text-align:center;padding:12px}
+
+
+
+.container .user-details .bio{
+    position: relative;
+    margin-top: 32px;
+    color: #000;
+    font-weight: bold;
+    margin-left: 10px;
+    font-size: 14px;
+
+}
+
+.container .user-profile{
+    padding: 2px;
+    height: 100px;
+    width: 100%;
+    margin-top: 24px;
+    border-radius: 3px;
+    background-color: #778873;
+}
+
+
+.container .user-profile div{
+    height: 100px;
+    width: 33%;
+    float: left;
+    text-align: center;
+}
+
+.container .user-profile div span{
+    position: relative;
+    top: 14px;
+    font-size: 13px;
+    color: #fff;
+}
+
+
+.container .user-profile div h2{
+    position: relative;
+    top: 13px;
+    font-size: 30px;
+    color: #fff;
+}
+
+
+
+.container .user-other-details{
+    padding: 2px;
+    margin-top: 7px;
+
+}
+
+
+
+.container .user-other-details p{
+    color: #fff;
+    margin-top: 8px;
+    font-size: 15px;
+    
+}
+
+
+.container .user-other-details p i{
+    color: #000;
+    font-size: 14px;
+}
